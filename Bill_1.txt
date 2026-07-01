@@ -1,0 +1,21 @@
+FIRDOUSE ELECTRICALS & PLUMBING 
+DOCTOR STREET
+Phone: 8197302450
+GST No: GST Number
+--------------------------------------------------
+Bill No: 1
+Date: 20-08-2025
+Customer: GHPUS MURDESHWAR
+Customer Phone: 
+--------------------------------------------------
+Sl  Particulars        Qty   Rate   Amount
+--------------------------------------------------
+1   SWITCH             7     25.00  175.00
+2   SOCKET             3     60.00  180.00
+3   A.HOLDER           3     40.00  120.00
+--------------------------------------------------
+Total Amount: Rs. 475.00
+--------------------------------------------------
+PAID & CANCELLED
+Thank You! Visit Again
+
